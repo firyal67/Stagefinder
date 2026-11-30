@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StageFinder — Application de recherche de stages</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="nav-icon">🔍</span>
+            <span class="nav-title">StageFinder</span>
+        </div>
+        <a class="btn-nav" href="https://github.com/firyal67/Stagefinder" target="_blank">
+            GitHub
+        </a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">Application Android</div>
+            <h1 class="hero-title">
+                Trouvez votre stage<br />
+                <span class="highlight">idéal</span> en un clic
+            </h1>
+            <p class="hero-desc">
+                StageFinder centralise les offres de stage, gère vos favoris
+                et suit vos candidatures — le tout <strong>100 % hors ligne</strong>.
+            </p>
+            <div class="hero-buttons">
+                <a class="btn-primary" href="https://github.com/firyal67/Stagefinder/releases/latest" target="_blank">
+                    ⬇️ Télécharger l'APK
+                </a>
+                <a class="btn-secondary" href="https://github.com/firyal67/Stagefinder" target="_blank">
+                    Voir le code source
+                </a>
+            </div>
+        </div>
+        <div class="hero-phone">
+            <div class="phone-mockup">
+                <div class="phone-screen">
+                    <div class="app-header">
+                        <span class="app-name">StageFinder</span>
+                        <span class="app-sub">Trouvez votre stage idéal</span>
+                        <div class="search-bar-mock">🔍 Rechercher une offre…</div>
+                    </div>
+                    <div class="chips-row">
+                        <span class="chip active">Tous</span>
+                        <span class="chip">Info</span>
+                        <span class="chip">Gestion</span>
+                        <span class="chip">Design</span>
+                    </div>
+                    <div class="card-mock">
+                        <div class="card-title">Développeur Android Kotlin</div>
+                        <div class="card-company">Thales Digital</div>
+                        <div class="card-row">
+                            <span class="card-info">📍 Paris</span>
+                            <span class="card-info">⏱ 6 mois</span>
+                        </div>
+                        <span class="badge-domaine">Informatique</span>
+                    </div>
+                    <div class="card-mock">
+                        <div class="card-title">Designer UX/UI Mobile</div>
+                        <div class="card-company">BlaBlaCar</div>
+                        <div class="card-row">
+                            <span class="card-info">📍 Paris</span>
+                            <span class="card-info">⏱ 6 mois</span>
+                        </div>
+                        <span class="badge-domaine design">Design</span>
+                    </div>
+                    <div class="bottom-nav">
+                        <div class="nav-item active">🔍<span>Offres</span></div>
+                        <div class="nav-item">♡<span>Favoris</span></div>
+                        <div class="nav-item">📄<span>Candidatures</span></div>
+                        <div class="nav-item">👤<span>Profil</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FONCTIONNALITÉS -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">4 onglets, tout est là</h2>
+            <p class="section-sub">Une interface simple et claire pour gérer toute votre recherche de stage</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon" style="background:#EEF2FF;">🔍</div>
+                    <h3>Offres de stage</h3>
+                    <p>22 offres réalistes, filtre par domaine et recherche par mot-clé. Accédez au détail complet de chaque offre.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background:#FDF2F8;">❤️</div>
+                    <h3>Favoris</h3>
+                    <p>Sauvegardez les offres intéressantes d'un simple clic. Retrouvez-les dans l'onglet Favoris à tout moment.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background:#F0FDF4;">📋</div>
+                    <h3>Candidatures</h3>
+                    <p>Suivez chaque candidature : À envoyer → Envoyée → Entretien → Acceptée / Refusée. Date et notes incluses.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background:#FFF7ED;">👤</div>
+                    <h3>Profil étudiant</h3>
+                    <p>Renseignez vos informations personnelles, votre formation et le lien vers votre CV en ligne.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TECH STACK -->
+    <section class="tech" id="tech">
+        <div class="container">
+            <h2 class="section-title">Stack technique</h2>
+            <p class="section-sub">Architecture MVVM avec les meilleures pratiques Android</p>
+            <div class="tech-grid">
+                <div class="tech-item"><span class="tech-icon">🟣</span><span>Kotlin</span></div>
+                <div class="tech-item"><span class="tech-icon">🎨</span><span>Material Design 3</span></div>
+                <div class="tech-item"><span class="tech-icon">🏗️</span><span>MVVM</span></div>
+                <div class="tech-item"><span class="tech-icon">🗄️</span><span>Room (SQLite)</span></div>
+                <div class="tech-item"><span class="tech-icon">🧭</span><span>Navigation Component</span></div>
+                <div class="tech-item"><span class="tech-icon">🌊</span><span>Flow + LiveData</span></div>
+                <div class="tech-item"><span class="tech-icon">🔍</span><span>KSP</span></div>
+                <div class="tech-item"><span class="tech-icon">📦</span><span>ViewBinding</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DOMAINES -->
+    <section class="domains">
+        <div class="container">
+            <h2 class="section-title">7 domaines couverts</h2>
+            <div class="domains-grid">
+                <div class="domain-card info">💻 Informatique</div>
+                <div class="domain-card gestion">📊 Gestion</div>
+                <div class="domain-card marketing">📢 Marketing</div>
+                <div class="domain-card electronique">⚡ Électronique</div>
+                <div class="domain-card design">🎨 Design</div>
+                <div class="domain-card finance">💰 Finance</div>
+                <div class="domain-card rh">👥 Ressources Humaines</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <h2>Prêt à trouver votre stage ?</h2>
+            <p>Téléchargez l'APK et installez StageFinder sur votre Android</p>
+            <div class="cta-buttons">
+                <a class="btn-primary large" href="https://github.com/firyal67/Stagefinder/releases/latest" target="_blank">
+                    ⬇️ Télécharger l'APK
+                </a>
+                <a class="btn-outline large" href="https://github.com/firyal67/Stagefinder" target="_blank">
+                    ⭐ Star sur GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>StageFinder — Réalisé par <strong>Firyal GUEHIS</strong> · TD5TP10</p>
+            <p style="margin-top:6px; color:#94a3b8;">Projet Android Studio · Kotlin · MVVM · Room</p>
+        </div>
+    </footer>
+
+</body>
+</html>
