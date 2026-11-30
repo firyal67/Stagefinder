@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nom de l'application -->
+    <string name="app_name">StageFinder</string>
+
+    <!-- Onglets de navigation -->
+    <string name="offres_titre">Offres</string>
+    <string name="favoris_titre">Favoris</string>
+    <string name="candidatures_titre">Candidatures</string>
+    <string name="profil_titre">Profil</string>
+
+    <!-- Fragment Offres -->
+    <string name="rechercher_hint">Rechercher une offre…</string>
+    <string name="aucune_offre">Aucune offre trouvée pour ces critères.</string>
+
+    <!-- Fragment Favoris -->
+    <string name="aucun_favori">Aucun favori pour le moment.\nAjoutez des offres en cliquant sur ♡</string>
+
+    <!-- Fragment Candidatures -->
+    <string name="aucune_candidature">Aucune candidature pour le moment.\nPostulez depuis le détail d\'une offre.</string>
+
+    <!-- Détail offre -->
+    <string name="description_label">Description du poste</string>
+    <string name="postuler">Postuler</string>
+    <string name="retour_desc">Retour</string>
+    <string name="favori_desc">Ajouter aux favoris</string>
+
+    <!-- Messages toast -->
+    <string name="candidature_ajoutee">Candidature ajoutée !</string>
+    <string name="candidature_existante">Vous avez déjà postulé à cette offre.</string>
+    <string name="candidature_enregistree">Candidature enregistrée.</string>
+
+    <!-- Modifier candidature -->
+    <string name="modifier_candidature_titre">Modifier la candidature</string>
+    <string name="statut_label">Statut</string>
+    <string name="date_label">Date (optionnel)</string>
+    <string name="choisir_date_desc">Choisir une date</string>
+    <string name="notes_label">Notes (optionnel)</string>
+    <string name="enregistrer">Enregistrer</string>
+
+    <!-- Suppression -->
+    <string name="supprimer_desc">Supprimer</string>
+    <string name="supprimer_titre">Supprimer la candidature</string>
+    <string name="supprimer_message">Supprimer la candidature pour « %1$s » ?</string>
+    <string name="supprimer_confirmer">Supprimer</string>
+    <string name="annuler">Annuler</string>
+</resources>

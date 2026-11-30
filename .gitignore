@@ -1,0 +1,23 @@
+# Fichiers Android/Gradle générés
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+*.ap_
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+captures/
+
+# Keystore
+*.jks
+*.keystore
+
+# Logs
+*.log

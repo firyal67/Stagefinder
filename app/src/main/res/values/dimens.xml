@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="card_margin_horizontal">12dp</dimen>
+    <dimen name="card_margin_vertical">6dp</dimen>
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="chip_spacing">4dp</dimen>
+</resources>

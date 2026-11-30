@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/offresFragment"
+        android:icon="@drawable/ic_search"
+        android:title="@string/offres_titre" />
+
+    <item
+        android:id="@+id/favorisFragment"
+        android:icon="@drawable/ic_heart_outline"
+        android:title="@string/favoris_titre" />
+
+    <item
+        android:id="@+id/candidaturesFragment"
+        android:icon="@drawable/ic_candidatures"
+        android:title="@string/candidatures_titre" />
+
+    <item
+        android:id="@+id/profilFragment"
+        android:icon="@drawable/ic_profil"
+        android:title="@string/profil_titre" />
+
+</menu>

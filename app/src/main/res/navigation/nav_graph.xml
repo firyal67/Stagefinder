@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/offresFragment">
+
+    <fragment
+        android:id="@+id/offresFragment"
+        android:name="com.stagefinder.app.ui.OffresFragment"
+        android:label="@string/offres_titre"
+        tools:layout="@layout/fragment_offres" />
+
+    <fragment
+        android:id="@+id/favorisFragment"
+        android:name="com.stagefinder.app.ui.FavorisFragment"
+        android:label="@string/favoris_titre"
+        tools:layout="@layout/fragment_favoris" />
+
+    <fragment
+        android:id="@+id/candidaturesFragment"
+        android:name="com.stagefinder.app.ui.CandidaturesFragment"
+        android:label="@string/candidatures_titre"
+        tools:layout="@layout/fragment_candidatures" />
+
+    <fragment
+        android:id="@+id/profilFragment"
+        android:name="com.stagefinder.app.ui.ProfilFragment"
+        android:label="@string/profil_titre"
+        tools:layout="@layout/fragment_profil" />
+
+</navigation>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Icône StageFinder : loupe stylisée -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,20 C31.2,20 20,31.2 20,45 C20,58.8 31.2,70 45,70 C52.1,70 58.5,67.1 63.2,62.4 L80,79.2 L84.2,75 L67.4,58.2 C72.1,53.5 75,47.1 75,40 C75,26.2 63.8,15 50,15 Z M45,65 C34,65 25,56 25,45 C25,34 34,25 45,25 C56,25 65,34 65,45 C65,56 56,65 45,65 Z"/>
+</vector>

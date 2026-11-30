@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs primaires : violet/indigo vif -->
+    <color name="md_theme_light_primary">#5C6BC0</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#E8EAF6</color>
+    <color name="md_theme_light_onPrimaryContainer">#1A237E</color>
+    <color name="md_theme_light_secondary">#7E57C2</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#EDE7F6</color>
+    <color name="md_theme_light_onSecondaryContainer">#311B92</color>
+    <color name="md_theme_light_error">#E53935</color>
+    <color name="md_theme_light_errorContainer">#FFEBEE</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_onErrorContainer">#B71C1C</color>
+
+    <!-- Fond : blanc cassé légèrement bleuté -->
+    <color name="md_theme_light_background">#F5F6FA</color>
+    <color name="md_theme_light_onBackground">#111827</color>
+
+    <!-- Surface : blanc pur -->
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#111827</color>
+    <color name="md_theme_light_surfaceVariant">#E8EAF6</color>
+    <color name="md_theme_light_onSurfaceVariant">#374151</color>
+    <color name="md_theme_light_outline">#9CA3AF</color>
+
+    <!-- Texte : noir très foncé pour netteté maximale -->
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#374151</color>
+    <color name="text_hint">#9CA3AF</color>
+
+    <!-- Icône lanceur -->
+    <color name="ic_launcher_background">#5C6BC0</color>
+
+    <!-- Couleurs vives par domaine -->
+    <color name="domaine_informatique_bg">#E3F2FD</color>
+    <color name="domaine_informatique_text">#0D47A1</color>
+    <color name="domaine_gestion_bg">#E8F5E9</color>
+    <color name="domaine_gestion_text">#1B5E20</color>
+    <color name="domaine_marketing_bg">#FCE4EC</color>
+    <color name="domaine_marketing_text">#880E4F</color>
+    <color name="domaine_electronique_bg">#FFF8E1</color>
+    <color name="domaine_electronique_text">#E65100</color>
+    <color name="domaine_design_bg">#F3E5F5</color>
+    <color name="domaine_design_text">#4A148C</color>
+    <color name="domaine_finance_bg">#E0F2F1</color>
+    <color name="domaine_finance_text">#004D40</color>
+
+    <!-- Couleurs des statuts -->
+    <color name="statut_a_envoyer">#E8EAF6</color>
+    <color name="statut_a_envoyer_text">#3949AB</color>
+    <color name="statut_envoyee">#E3F2FD</color>
+    <color name="statut_envoyee_text">#0D47A1</color>
+    <color name="statut_entretien">#FFF8E1</color>
+    <color name="statut_entretien_text">#E65100</color>
+    <color name="statut_acceptee">#E8F5E9</color>
+    <color name="statut_acceptee_text">#1B5E20</color>
+    <color name="statut_refusee">#FFEBEE</color>
+    <color name="statut_refusee_text">#B71C1C</color>
+</resources>

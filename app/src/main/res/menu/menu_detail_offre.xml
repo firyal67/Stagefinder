@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Menu de la toolbar dans le détail d'une offre.
+    Contient l'icône cœur pour ajouter/retirer des favoris.
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_favori"
+        android:icon="@drawable/ic_heart_outline"
+        android:title="@string/favori_desc"
+        app:showAsAction="always" />
+
+</menu>
